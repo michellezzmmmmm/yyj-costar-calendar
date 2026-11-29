@@ -1,7 +1,7 @@
 {
   "name_a": "郑艺彬",
   "name_b": "叶筱玮",
-  "generated_at": "2026-11-15T22:28:21.604567+00:00",
+  "generated_at": "2026-11-29T23:41:49.118609+00:00",
   "shows": [
     {
       "musical": "白夜行",
@@ -3812,11 +3812,27 @@
       "roleB": null
     },
     {
+      "musical": "Gray House",
+      "city": "上海",
+      "theatre": "星空间·星空穹顶剧场",
+      "time": "2027-01-21 19:30",
+      "roleA": "Jerome Miller",
+      "roleB": null
+    },
+    {
       "musical": "#0528",
       "city": "苏州",
       "theatre": "苏州文化艺术中心大剧院",
       "time": "2027-01-23 14:00",
       "roleA": "Brandon",
+      "roleB": null
+    },
+    {
+      "musical": "Gray House",
+      "city": "上海",
+      "theatre": "星空间·星空穹顶剧场",
+      "time": "2027-01-28 19:30",
+      "roleA": "Jerome Miller",
       "roleB": null
     }
   ]
